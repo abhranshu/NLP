@@ -1,0 +1,33 @@
+# NLP module dependencies
+# Install with: pip install -r requirements.txt
+
+# Language detection
+langdetect==1.0.9
+
+# Translation
+deep-translator==1.11.4
+
+# NLP / NER
+spacy==3.7.4
+# After install, download model:
+# python -m spacy download en_core_web_md
+
+# BERT / Transformers (intent classifier)
+transformers==4.39.3
+torch==2.2.2          # or torch with CUDA: torch==2.2.2+cu118
+datasets==2.18.0
+scikit-learn==1.4.1
+joblib==1.3.2
+numpy==1.26.4
+
+# Date parsing
+python-dateutil==2.9.0
+
+# API (for backend integration)
+fastapi==0.110.0
+uvicorn==0.29.0
+pydantic==2.6.4
+
+# Database
+pymongo==4.6.3
+motor==3.3.2           # async MongoDB driver
