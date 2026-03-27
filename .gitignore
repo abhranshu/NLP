@@ -1,0 +1,92 @@
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ── Virtual environments ────────────────────────────────────────────────────────
+venv/
+env/
+ENV/
+.venv/
+.env/
+myenv/
+
+# ── Environment / secrets ───────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+secrets.json
+
+# ── Large Dataset files ─────────────────────────────────────────────────────────
+DataSet/
+*.csv
+*.sqlite
+*.db
+*.xlsx
+*.xls
+
+# ── JSON data dumps (large) ─────────────────────────────────────────────────────
+DataSet/*.json
+
+# ── Zip / archive files ─────────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ── Trained ML models (can be very large) ──────────────────────────────────────
+models/
+*.bin
+*.safetensors
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# ── Jupyter Notebooks checkpoints ───────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── IDE / Editor files ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.code-workspace
+
+# ── OS files ────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ────────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Testing / coverage ──────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Node / Frontend (if added later) ───────────────────────────────────────────
+node_modules/
+.next/
+dist/
