@@ -16,7 +16,7 @@ INTENT_TO_DEPT = {
         "dept_code": "BWSSB",
         "dept_name": "Bangalore Water Supply and Sewerage Board",
         "contact": "1916",
-        "portal": "https://bwssb.gov.in",
+        "portal": "https://bwssb.karnataka.gov.in/en",
     },
     "electricity":             {
         "dept_code": "BESCOM",
@@ -40,7 +40,7 @@ INTENT_TO_DEPT = {
         "dept_code": "BWSSB",
         "dept_name": "Bangalore Water Supply and Sewerage Board",
         "contact": "1916",
-        "portal": "https://bwssb.gov.in",
+        "portal": "https://bwssb.karnataka.gov.in/en",
     },
     "property_tax":            {
         "dept_code": "BBMP_TAX",
@@ -58,7 +58,7 @@ INTENT_TO_DEPT = {
         "dept_code": "FOOD_CIVIL",
         "dept_name": "Karnataka Food and Civil Supplies Department",
         "contact": "1967",
-        "portal": "https://ahara.kar.nic.in",
+        "portal": "https://ahara.karnataka.gov.in/",
     },
     "police_complaint":        {
         "dept_code": "POLICE",
@@ -76,13 +76,13 @@ INTENT_TO_DEPT = {
         "dept_code": "EDUCATION",
         "dept_name": "Karnataka School Education Department",
         "contact": "08022032177",
-        "portal": "https://schooleducation.kar.nic.in",
+        "portal": "https://schooleducation.karnataka.gov.in/en",
     },
     "other":                   {
         "dept_code": "GENERAL",
         "dept_name": "Karnataka CM Helpline (Janaspandana)",
         "contact": "1902",
-        "portal": "https://janaspandana.karnataka.gov.in",
+        "portal": "https://ipgrs.karnataka.gov.in/",
     },
 }
 

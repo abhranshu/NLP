@@ -46,10 +46,14 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-# ── CORS (allow frontend on localhost:3000 during dev) ─────────────────────────
+# ── CORS ────────────────────────────────────────────────────────────────────────
+# Browsers treat http://localhost:* and http://127.0.0.1:* as different origins.
+# Live Server often uses 127.0.0.1 — include a regex so preflight OPTIONS succeeds.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=settings.ALLOWED_ORIGINS,
+    # Include "null" origin for local file:// frontend during development.
+    allow_origins=[*settings.ALLOWED_ORIGINS, "null"],
+    allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

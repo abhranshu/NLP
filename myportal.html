@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Portal - GrievanceAI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&amp;family=Public+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .newsreader { font-family: 'Newsreader', serif; }
+        .publicSans { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#c6c5d5",
+                        "secondary": "#8f4e00",
+                        "inverse-primary": "#bfc2ff",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#72de5c",
+                        "primary": "#00003c",
+                        "on-background": "#191c1d",
+                        "on-primary-fixed": "#00006e",
+                        "on-tertiary-fixed": "#012200",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#000f00",
+                        "tertiary-fixed": "#8dfc75",
+                        "secondary-fixed": "#ffdcc2",
+                        "secondary-fixed-dim": "#ffb77a",
+                        "inverse-surface": "#2e3132",
+                        "inverse-on-surface": "#f0f1f2",
+                        "outline": "#767684",
+                        "on-secondary-fixed-variant": "#6d3a00",
+                        "surface-container": "#edeeef",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#319e23",
+                        "background": "#f8f9fa",
+                        "surface-tint": "#4b53bc",
+                        "surface": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d9dadb",
+                        "secondary-container": "#fe9832",
+                        "on-primary-container": "#777eea",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#2e1500",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#e0e0ff",
+                        "primary-fixed-dim": "#bfc2ff",
+                        "on-secondary-container": "#683700",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-low": "#f3f4f5",
+                        "tertiary-container": "#012900",
+                        "on-primary-fixed-variant": "#3239a3",
+                        "on-surface": "#191c1d",
+                        "surface-bright": "#f8f9fa",
+                        "primary-container": "#000080",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary-fixed-variant": "#035300",
+                        "on-surface-variant": "#464653",
+                        "surface-container-highest": "#e1e3e4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Public Sans"],
+                        "label-bold": ["Public Sans"],
+                        "headline-md": ["Newsreader"],
+                        "body-md": ["Public Sans"],
+                        "headline-sm": ["Newsreader"],
+                        "body-lg": ["Public Sans"],
+                        "display-lg": ["Newsreader"]
+                    },
+                    "fontSize": {
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-[1280px] mx-auto">
+<div class="flex items-center gap-4">
+<span class="text-lg font-extrabold text-blue-900 dark:text-white uppercase tracking-widest font-display-lg">GrievanceAI</span>
+</div>
+<nav class="hidden md:flex items-center space-x-8 font-serif antialiased text-sm tracking-tight">
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-100 transition-colors duration-200" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-100 transition-colors duration-200" href="#">Track Status</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-100 transition-colors duration-200" href="#">Departments</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-100 transition-colors duration-200" href="#">FAQ</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-600 cursor-pointer hover:bg-slate-50 p-2 rounded-full transition-colors" data-icon="language">language</span>
+<span class="material-symbols-outlined text-slate-600 cursor-pointer hover:bg-slate-50 p-2 rounded-full transition-colors" data-icon="settings">settings</span>
+<button class="bg-primary text-on-primary font-label-bold px-6 py-2 rounded shadow-sm hover:opacity-90 active:opacity-70 transition-all">Login</button>
+</div>
+</div>
+</header>
+<div class="flex min-h-screen">
+<!-- Side Navigation Bar -->
+<aside class="hidden lg:flex flex-col fixed left-0 top-[60px] h-[calc(100vh-60px)] w-64 py-6 bg-slate-50 dark:bg-slate-950 border-r border-slate-200 dark:border-slate-800 font-serif text-base z-40">
+<div class="px-6 mb-8">
+<h2 class="font-bold text-blue-900 dark:text-white text-lg">National Portal</h2>
+<p class="text-xs text-slate-500 uppercase tracking-widest">Government of India</p>
+</div>
+<nav class="flex-grow space-y-1">
+<a class="flex items-center px-6 py-3 bg-blue-50 dark:bg-blue-900/20 text-blue-900 dark:text-blue-200 font-semibold border-r-4 border-blue-900 transition-transform duration-150 rounded-r-lg" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center px-6 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-900 hover:translate-x-1 transition-transform duration-150 rounded-r-lg" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="add_box">add_box</span>
+<span>Submit Grievance</span>
+</a>
+<a class="flex items-center px-6 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-900 hover:translate-x-1 transition-transform duration-150 rounded-r-lg" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="history">history</span>
+<span>My History</span>
+</a>
+<a class="flex items-center px-6 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-900 hover:translate-x-1 transition-transform duration-150 rounded-r-lg" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="contact_support">contact_support</span>
+<span>Help Desk</span>
+</a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="w-full bg-secondary-container text-on-secondary-container font-label-bold py-3 rounded-lg shadow-sm hover:opacity-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                    New Grievance
+                </button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-grow lg:ml-64 p-8 max-w-[1280px]">
+<!-- Hero Header -->
+<header class="mb-10">
+<h1 class="font-headline-md text-primary mb-2">Welcome back, Rajesh Kumar</h1>
+<p class="font-body-md text-on-surface-variant">Centralized Public Grievance Redress and Monitoring System (CPGRAMS)</p>
+</header>
+<!-- Key Metrics Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-10">
+<!-- Metric 1 -->
+<div class="bg-white p-6 border border-outline-variant border-t-4 border-t-primary shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="folder_shared">folder_shared</span>
+<span class="bg-primary/10 text-primary px-2 py-1 text-xs font-bold rounded">Lifetime</span>
+</div>
+<div class="text-4xl font-bold font-headline-sm text-primary">12</div>
+<div class="text-caption text-on-surface-variant font-label-bold uppercase">Total Filed</div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-white p-6 border border-outline-variant border-t-4 border-t-tertiary-container shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-on-tertiary-container text-3xl" data-icon="check_circle">check_circle</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-1 text-xs font-bold rounded">84% Rate</span>
+</div>
+<div class="text-4xl font-bold font-headline-sm text-on-tertiary-container">08</div>
+<div class="text-caption text-on-surface-variant font-label-bold uppercase">Resolved</div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-white p-6 border border-outline-variant border-t-4 border-t-surface-tint shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-surface-tint text-3xl" data-icon="pending_actions">pending_actions</span>
+<span class="bg-primary-fixed text-on-primary-fixed-variant px-2 py-1 text-xs font-bold rounded">Active</span>
+</div>
+<div class="text-4xl font-bold font-headline-sm text-surface-tint">03</div>
+<div class="text-caption text-on-surface-variant font-label-bold uppercase">In Progress</div>
+</div>
+<!-- Metric 4 -->
+<div class="bg-white p-6 border border-outline-variant border-t-4 border-t-secondary shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="error">error</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant px-2 py-1 text-xs font-bold rounded">Urgent</span>
+</div>
+<div class="text-4xl font-bold font-headline-sm text-secondary">01</div>
+<div class="text-caption text-on-surface-variant font-label-bold uppercase">Action Required</div>
+</div>
+</section>
+<!-- Main Layout Grid (Asymmetric) -->
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-gutter">
+<!-- Data Table Section -->
+<section class="xl:col-span-2 space-y-6">
+<div class="bg-white border border-outline-variant shadow-sm overflow-hidden">
+<div class="p-6 border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-headline-sm text-primary">Recent Grievances</h3>
+<button class="text-primary font-label-bold flex items-center hover:underline">
+                                View All <span class="material-symbols-outlined text-sm ml-1" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-slate-50 border-b border-outline-variant">
+<th class="p-4 font-label-bold text-on-surface-variant uppercase text-xs">ID</th>
+<th class="p-4 font-label-bold text-on-surface-variant uppercase text-xs">Subject</th>
+<th class="p-4 font-label-bold text-on-surface-variant uppercase text-xs">Department</th>
+<th class="p-4 font-label-bold text-on-surface-variant uppercase text-xs">Date</th>
+<th class="p-4 font-label-bold text-on-surface-variant uppercase text-xs">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="p-4 font-label-bold text-primary">#GR-9921</td>
+<td class="p-4 text-sm font-body-md">Delayed Pension Disbursement</td>
+<td class="p-4 text-sm font-body-md">Department of Post</td>
+<td class="p-4 text-sm font-body-md text-on-surface-variant">12 Oct 2024</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-secondary-container/20 text-on-secondary-container text-xs font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                                                In Progress
+                                            </span>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="p-4 font-label-bold text-primary">#GR-8842</td>
+<td class="p-4 text-sm font-body-md">Broadband Connectivity Issue</td>
+<td class="p-4 text-sm font-body-md">Telecommunications</td>
+<td class="p-4 text-sm font-body-md text-on-surface-variant">05 Oct 2024</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-tertiary-fixed-dim/20 text-on-tertiary-container text-xs font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim"></span>
+                                                Resolved
+                                            </span>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="p-4 font-label-bold text-primary">#GR-7719</td>
+<td class="p-4 text-sm font-body-md">Street Light Maintenance</td>
+<td class="p-4 text-sm font-body-md">Urban Development</td>
+<td class="p-4 text-sm font-body-md text-on-surface-variant">28 Sep 2024</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-error-container/20 text-error text-xs font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                                                Action Required
+                                            </span>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="p-4 font-label-bold text-primary">#GR-6651</td>
+<td class="p-4 text-sm font-body-md">Water Billing Discrepancy</td>
+<td class="p-4 text-sm font-body-md">Water Resources</td>
+<td class="p-4 text-sm font-body-md text-on-surface-variant">15 Sep 2024</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-tertiary-fixed-dim/20 text-on-tertiary-container text-xs font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim"></span>
+                                                Resolved
+                                            </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Sidebar Content -->
+<aside class="space-y-gutter">
+<!-- CTA Card -->
+<div class="relative overflow-hidden bg-primary p-8 rounded-lg shadow-xl group">
+<div class="relative z-10">
+<h3 class="font-headline-sm text-on-primary mb-2">Need to raise a concern?</h3>
+<p class="text-primary-fixed-dim mb-6 text-sm">Experience our simplified AI-assisted grievance filing process for faster resolution.</p>
+<button class="bg-secondary-container text-on-secondary-container font-label-bold px-6 py-3 w-full rounded hover:scale-[1.02] transition-transform flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+                                Start New Application
+                            </button>
+</div>
+<!-- Decorative background element -->
+<div class="absolute -right-10 -bottom-10 opacity-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[160px] text-white" data-icon="gavel">gavel</span>
+</div>
+</div>
+<!-- Helpful Links Card -->
+<div class="bg-white border border-outline-variant p-6 shadow-sm">
+<h4 class="font-label-bold text-primary uppercase text-xs mb-4">Quick Resources</h4>
+<ul class="space-y-4">
+<li>
+<a class="flex items-center gap-3 text-sm text-on-surface hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary" data-icon="description">description</span>
+<span>Download Filing Guide (PDF)</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 text-sm text-on-surface hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary" data-icon="policy">policy</span>
+<span>Citizen Charter 2024</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 text-sm text-on-surface hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary" data-icon="live_help">live_help</span>
+<span>Frequently Asked Questions</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- Department Support -->
+<div class="bg-surface-container-low p-6 rounded-lg border border-outline-variant">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-inner">
+<span class="material-symbols-outlined text-primary" data-icon="support_agent">support_agent</span>
+</div>
+<div>
+<h4 class="font-label-bold text-primary">Departmental Support</h4>
+<p class="text-caption">Available 10 AM - 5 PM</p>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant mb-4">Dedicated support for technical issues during application filing.</p>
+<a class="text-secondary font-bold block text-lg hover:underline" href="tel:1800-11-22-33">1800-11-22-33</a>
+</div>
+</aside>
+</div>
+</main>
+</div>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 mt-12 py-8 px-6">
+<div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="font-serif text-xs leading-relaxed text-slate-500 dark:text-slate-400 text-center md:text-left">
+                © 2024 National Grievance Redressal System. Ministry of Personnel, Public Grievances and Pensions.
+            </div>
+<div class="flex flex-wrap justify-center gap-6 font-serif text-xs">
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors" href="#">Accessibility Statement</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors" href="#">Sitemap</a>
+</div>
+</div>
+</footer>
+</body></html>

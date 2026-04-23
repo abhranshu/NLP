@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&amp;family=Newsreader:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#c6c5d5",
+                        "secondary": "#8f4e00",
+                        "inverse-primary": "#bfc2ff",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#72de5c",
+                        "primary": "#00003c",
+                        "on-background": "#191c1d",
+                        "on-primary-fixed": "#00006e",
+                        "on-tertiary-fixed": "#012200",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#000f00",
+                        "tertiary-fixed": "#8dfc75",
+                        "secondary-fixed": "#ffdcc2",
+                        "secondary-fixed-dim": "#ffb77a",
+                        "inverse-surface": "#2e3132",
+                        "inverse-on-surface": "#f0f1f2",
+                        "outline": "#767684",
+                        "on-secondary-fixed-variant": "#6d3a00",
+                        "surface-container": "#edeeef",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#319e23",
+                        "background": "#f8f9fa",
+                        "surface-tint": "#4b53bc",
+                        "surface": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d9dadb",
+                        "secondary-container": "#fe9832",
+                        "on-primary-container": "#777eea",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#2e1500",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#e0e0ff",
+                        "primary-fixed-dim": "#bfc2ff",
+                        "on-secondary-container": "#683700",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-low": "#f3f4f5",
+                        "tertiary-container": "#012900",
+                        "on-primary-fixed-variant": "#3239a3",
+                        "on-surface": "#191c1d",
+                        "surface-bright": "#f8f9fa",
+                        "primary-container": "#00003c",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary-fixed-variant": "#035300",
+                        "on-surface-variant": "#464653",
+                        "surface-container-highest": "#e1e3e4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Public Sans"],
+                        "label-bold": ["Public Sans"],
+                        "headline-md": ["Newsreader"],
+                        "body-md": ["Public Sans"],
+                        "headline-sm": ["Newsreader"],
+                        "body-lg": ["Public Sans"],
+                        "display-lg": ["Newsreader"]
+                    },
+                    "fontSize": {
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { background-color: #f8f9fa; }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Top Navigation Bar -->
+<header class="bg-white dark:bg-slate-900 shadow-sm dark:shadow-none border-b border-slate-200 dark:border-slate-800 sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-[1280px] mx-auto">
+<div class="flex items-center gap-4">
+<div class="text-lg font-extrabold text-blue-900 dark:text-white uppercase tracking-widest font-serif antialiased">
+                    GrievanceAI
+                </div>
+</div>
+<nav class="hidden md:flex items-center gap-8 font-serif antialiased text-sm tracking-tight">
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-100 transition-colors duration-200" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-100 transition-colors duration-200" href="#">Track Status</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-100 transition-colors duration-200" href="#">Departments</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-100 transition-colors duration-200" href="#">FAQ</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-600 cursor-pointer p-2 rounded-full hover:bg-slate-50">language</span>
+<span class="material-symbols-outlined text-slate-600 cursor-pointer p-2 rounded-full hover:bg-slate-50">settings</span>
+<button class="bg-primary text-on-primary px-6 py-2 rounded font-label-bold text-label-bold uppercase tracking-wider">Login</button>
+</div>
+</div>
+</header>
+<div class="flex max-w-[1440px] mx-auto min-h-screen">
+<!-- Side Navigation Bar -->
+<aside class="hidden lg:flex flex-col fixed left-0 top-16 h-[calc(100vh-64px)] w-64 py-6 bg-slate-50 border-r border-slate-200 font-serif text-base z-40">
+<div class="px-6 mb-8">
+<p class="font-bold text-blue-900 uppercase text-xs tracking-widest">National Portal</p>
+<p class="text-slate-500 text-xs">Government of India</p>
+</div>
+<nav class="flex-1 space-y-1 px-3">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:bg-slate-100 hover:translate-x-1 transition-transform duration-150 rounded-r-lg" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-blue-50 text-blue-900 font-semibold border-r-4 border-blue-900 rounded-r-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_box</span>
+<span>Submit Grievance</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:bg-slate-100 hover:translate-x-1 transition-transform duration-150 rounded-r-lg" href="#">
+<span class="material-symbols-outlined">history</span>
+<span>My History</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:bg-slate-100 hover:translate-x-1 transition-transform duration-150 rounded-r-lg" href="#">
+<span class="material-symbols-outlined">contact_support</span>
+<span>Help Desk</span>
+</a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="w-full bg-secondary-container text-on-secondary-container py-3 rounded-lg font-label-bold flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined">add</span>
+                    New Grievance
+                </button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 ml-0 lg:ml-64 p-8">
+<div class="max-w-[1280px] mx-auto">
+<!-- Page Header -->
+<div class="mb-10">
+<h1 class="font-headline-md text-headline-md text-primary mb-2">Submit New Grievance</h1>
+<p class="text-body-md text-on-surface-variant max-w-2xl">Ensure all details are accurate. Our AI system will analyze your submission in real-time to route it to the appropriate department for faster resolution.</p>
+</div>
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
+<!-- Left Column: Submission Form -->
+<div class="xl:col-span-8 bg-white border border-outline-variant rounded-xl overflow-hidden">
+<div class="h-1 bg-primary w-full"></div>
+<form class="p-8 space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-bold text-label-bold text-on-surface">Full Name</label>
+<input class="w-full px-4 py-3 rounded border border-outline-variant focus:border-primary focus:ring-0 transition-colors" placeholder="As per official documents" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-bold text-label-bold text-on-surface">Citizen ID / Aadhar Number</label>
+<input class="w-full px-4 py-3 rounded border border-outline-variant focus:border-primary focus:ring-0 transition-colors" placeholder="XXXX-XXXX-XXXX" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-bold text-label-bold text-on-surface">Contact Number</label>
+<div class="flex">
+<span class="inline-flex items-center px-3 bg-surface-container border border-r-0 border-outline-variant rounded-l text-on-surface-variant">+91</span>
+<input class="w-full px-4 py-3 rounded-r border border-outline-variant focus:border-primary focus:ring-0 transition-colors" type="tel"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-bold text-label-bold text-on-surface">Email Address</label>
+<input class="w-full px-4 py-3 rounded border border-outline-variant focus:border-primary focus:ring-0 transition-colors" placeholder="example@domain.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-end">
+<label class="font-label-bold text-label-bold text-on-surface">Detailed Grievance</label>
+<span class="text-caption font-caption text-on-surface-variant">Max 2000 words</span>
+</div>
+<textarea class="w-full px-4 py-3 rounded border border-outline-variant focus:border-primary focus:ring-0 transition-colors resize-none" placeholder="Please provide a comprehensive description of the issue including dates, locations, and personnel involved if applicable..." rows="8"></textarea>
+</div>
+<div class="space-y-4">
+<label class="font-label-bold text-label-bold text-on-surface">Supporting Documents (Optional)</label>
+<div class="border-2 border-dashed border-outline-variant rounded-lg p-8 text-center bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-outline mb-2">upload_file</span>
+<p class="text-body-md text-on-surface">Drag and drop files here, or <span class="text-primary font-bold">browse</span></p>
+<p class="text-caption text-on-surface-variant mt-1">PDF, JPG, PNG up to 10MB</p>
+</div>
+</div>
+<div class="pt-4 flex justify-between items-center">
+<button class="px-6 py-3 border border-primary text-primary font-label-bold rounded hover:bg-slate-50 transition-colors uppercase" type="button">Save Draft</button>
+<button class="px-12 py-3 bg-primary text-on-primary font-label-bold rounded shadow-md hover:opacity-90 transition-opacity uppercase" type="submit">Submit Official Complaint</button>
+</div>
+</form>
+</div>
+<!-- Right Column: AI Analysis & Guidelines -->
+<div class="xl:col-span-4 space-y-6">
+<!-- AI Insight Card -->
+<div class="bg-primary text-on-primary p-6 rounded-xl shadow-lg relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</div>
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-tertiary-fixed">smart_toy</span>
+<h3 class="font-headline-sm text-headline-sm">AI Analysis</h3>
+</div>
+<div class="space-y-4">
+<div class="bg-white/10 rounded-lg p-4 backdrop-blur-sm border border-white/10">
+<p class="text-caption opacity-80 uppercase tracking-widest mb-1">Language Detected</p>
+<p class="font-label-bold">English (Analyzing for Regional Nuances...)</p>
+</div>
+<div class="bg-white/10 rounded-lg p-4 backdrop-blur-sm border border-white/10">
+<p class="text-caption opacity-80 uppercase tracking-widest mb-1">Proposed Department</p>
+<div class="flex items-center gap-2">
+<p class="font-label-bold">Public Works Department</p>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed text-[10px] px-1.5 py-0.5 rounded-full font-bold">94% MATCH</span>
+</div>
+</div>
+<div class="bg-white/10 rounded-lg p-4 backdrop-blur-sm border border-white/10">
+<p class="text-caption opacity-80 uppercase tracking-widest mb-1">Estimated Resolution Time</p>
+<p class="font-label-bold">12 - 15 Working Days</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Guidelines Card -->
+<div class="bg-white border border-outline-variant rounded-xl overflow-hidden">
+<div class="h-1 bg-secondary-container w-full"></div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Submission Guidelines</h3>
+<ul class="space-y-4">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-container text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<p class="text-body-md text-on-surface-variant"><span class="font-bold text-on-surface">Accuracy:</span> Ensure IDs and dates are correct to prevent administrative delays.</p>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-container text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<p class="text-body-md text-on-surface-variant"><span class="font-bold text-on-surface">Language:</span> You may submit in any of the 22 scheduled languages.</p>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-container text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<p class="text-body-md text-on-surface-variant"><span class="font-bold text-on-surface">Privacy:</span> Your data is protected under the National Data Governance Policy.</p>
+</li>
+</ul>
+<div class="mt-6 pt-6 border-t border-slate-100">
+<img alt="Official Government Emblem for validation" class="w-24 opacity-50 grayscale mx-auto" data-alt="The Lion Capital of Ashoka national emblem of India in high resolution white marble texture against a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6JXxKRJAd0X7l0sF08eGSEuwPgyaAj-D1dxLwlawzXHRiaHg7EBz883F5rUaoa_KRQjIwo1PQMAKqp1PG6SvgcF8gelSYoAE1FgzV-TOh_IEwke1jeL02stczRNZQ24TA26QpuEqZG4ASReTdrQywhc7DVzrcbs5XcPs6-IxRdASoDZzU_OxWs8Rm73o_26be7AyoLC2RWDliG8zsf5jYdbUeZa8tucxOwZOX2gYGoQlrTRmldFtWh4L5XYDGlbQ6vJiR92vypYs"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200 mt-auto">
+<div class="w-full py-8 px-6 flex flex-col md:flex-row justify-between items-center max-w-[1280px] mx-auto font-serif text-xs leading-relaxed">
+<div class="text-slate-500 mb-4 md:mb-0 text-center md:text-left">
+                © 2024 National Grievance Redressal System. Ministry of Personnel, Public Grievances and Pensions.
+            </div>
+<div class="flex gap-6 text-slate-500">
+<a class="hover:text-blue-700 transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-blue-700 transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-blue-700 transition-colors" href="#">Accessibility Statement</a>
+<a class="hover:text-blue-700 transition-colors" href="#">Sitemap</a>
+</div>
+</div>
+</footer>
+</body></html>
